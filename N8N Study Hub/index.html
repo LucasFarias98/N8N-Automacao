@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>N8N Study Hub - Anotações de Automação</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=VT323&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <div class="nav-content">
+            <div class="logo">⚡ N8N HUB</div>
+            <ul class="nav-links">
+                <li><a onclick="showSection('inicio')" class="active">Início</a></li>
+                <li><a onclick="showSection('estudos')">Meus Estudos</a></li>
+                <li><a onclick="showSection('resumos')">Resumos Técnicos</a></li>
+                <li><a onclick="showSection('sobre')">Sobre</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Container Principal -->
+    <div class="container">
+        <!-- SEÇÃO: INÍCIO -->
+        <section id="inicio" class="active">
+            <div class="hero">
+                <h1>N8N: Automação de Processos com IA</h1>
+                <p>Anotações completas sobre a plataforma N8N - fluxos de trabalho automatizados</p>
+                <p class="text-secondary">Plataforma poderosa de automação para integração de ferramentas e criação de workflows inteligentes</p>
+            </div>
+
+            <div class="grid">
+                <div class="card">
+                    <h3>🚀 Visão Geral</h3>
+                    <p>N8N é uma plataforma de automação de código aberto que permite criar fluxos de trabalho complexos com precisão de código ou velocidade de arrastar e soltar.</p>
+                    <span class="badge">Open Source</span>
+                    <span class="badge">Flexível</span>
+                </div>
+                <div class="card">
+                    <h3>⚙️ Integração</h3>
+                    <p>Conecte centenas de aplicações: Google Sheets, Gmail, APIs, MailChimp, PostgreSQL, agentes de IA como ChatGPT e muito mais.</p>
+                    <span class="badge">APIs</span>
+                    <span class="badge">Webhooks</span>
+                </div>
+                <div class="card">
+                    <h3>🎯 Casos de Uso</h3>
+                    <p>Automação de vendas, monitoramento de dados, processamento de feedbacks, envio de relatórios, gestão de estoque e muito mais.</p>
+                    <span class="badge">BI</span>
+                    <span class="badge">Análise</span>
+                </div>
+            </div>
+
+            <div class="card highlight">
+                <strong>📌 Diferencial do N8N:</strong> Não possui restrições corporativas como o Power Automate. Oferece maior liberdade para implementar agentes de IA em múltiplas etapas e integrar aplicações sem limitações de plataforma.
+            </div>
+        </section>
+
+        <!-- SEÇÃO: MEUS ESTUDOS -->
+        <section id="estudos">
+            <h1>Meus Estudos</h1>
+            <p>Estrutura completa de aprendizado sobre N8N, desde o básico até automações avançadas.</p>
+
+            <div class="card">
+                <h2>📚 Módulos de Aprendizado</h2>
+                
+                <div class="card">
+                    <h3>1️⃣ Introdução ao N8N</h3>
+                    <ul>
+                        <li><strong>O que é N8N:</strong> Plataforma de automação de código aberto com interface visual e suporte a código</li>
+                        <li><strong>Comparação com Power Automate:</strong> Maior flexibilidade, sem restrições Microsoft, melhor para IA</li>
+                        <li><strong>Vantagens:</strong> Hospedagem própria, código aberto, integração com qualquer API</li>
+                        <li><strong>Quando usar:</strong> Quando você precisa de automações personalizadas e fora do ecossistema Microsoft</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>2️⃣ Configuração e Primeiros Passos</h3>
+                    <ul>
+                        <li><strong>Criar conta:</strong> Acesse n8n.io, clique em "Começar", use e-mail pessoal (Gmail, Outlook)</li>
+                        <li><strong>Trial gratuito:</strong> 14 dias para explorar toda a plataforma</li>
+                        <li><strong>Interface:</strong> Menu lateral com workflows, opção "Create Workflow" no canto superior</li>
+                        <li><strong>Navegação:</strong> Use Ctrl+mouse para mover o canvas, scroll para zoom in/out</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>3️⃣ Gatilhos (Triggers)</h3>
+                    <p>São eventos que iniciam automaticamente um fluxo de trabalho:</p>
+                    <ul>
+                        <li><strong>Webhook Trigger:</strong> Acionado por eventos externos (formulários, integrações)</li>
+                        <li><strong>Cron Trigger:</strong> Execução em horários específicos (todos os dias às 14h)</li>
+                        <li><strong>Interval Trigger:</strong> Execução em intervalos regulares (a cada 5 minutos)</li>
+                        <li><strong>Event Trigger (Google Sheets):</strong> Quando novas linhas são adicionadas</li>
+                        <li><strong>On Schedule:</strong> Agendamento flexível (diário, semanal, etc)</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>4️⃣ Integração com Google Sheets</h3>
+                    <ul>
+                        <li><strong>Autenticação:</strong> Conectar conta Google no N8N (OAuth 2.0)</li>
+                        <li><strong>Get Rows in Sheet:</strong> Ler dados de uma planilha</li>
+                        <li><strong>Append Row in a Sheet:</strong> Adicionar linhas com dados processados</li>
+                        <li><strong>Mapeamento:</strong> Automático ou manual de colunas</li>
+                        <li><strong>Uso:</strong> Centralizar dados, automatizar transferências, criar backups</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>5️⃣ Processamento de Dados</h3>
+                    <ul>
+                        <li><strong>HTTP Request:</strong> Consumir APIs externas (GET, POST, etc)</li>
+                        <li><strong>Split Out:</strong> Dividir listas em itens individuais para processar</li>
+                        <li><strong>Edit Fields:</strong> Selecionar, renomear e mapear campos</li>
+                        <li><strong>IF (Condição):</strong> Executar ações diferentes baseado em condições</li>
+                        <li><strong>Convert to File:</strong> Transformar em CSV, JSON, Excel</li>
+                        <li><strong>Code Node:</strong> JavaScript ou Python para lógica customizada</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>6️⃣ Automação Avançada</h3>
+                    <ul>
+                        <li><strong>Gmail Integration:</strong> Enviar e-mails com templates e anexos dinâmicos</li>
+                        <li><strong>Monitoramento de Planilhas:</strong> Detectar alterações e gerar alertas</li>
+                        <li><strong>Exportação de Relatórios:</strong> Enviar CSV/Excel por e-mail automaticamente</li>
+                        <li><strong>Condições e Filtros:</strong> Roteamento inteligente de dados</li>
+                        <li><strong>Detector de Falhas:</strong> Monitorar execuções com erros e alertar gerentes</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: RESUMOS TÉCNICOS -->
+        <section id="resumos">
+            <h1>Resumos Técnicos</h1>
+            
+            <div class="version-toggle">
+                <button class="toggle-btn active" onclick="toggleVersion('tecnico')">📘 Versão Técnica</button>
+                <button class="toggle-btn" onclick="toggleVersion('eli12')">🎯 Versão Simplificada</button>
+            </div>
+
+            <!-- Conteúdo Técnico -->
+            <div class="content-version active" id="tecnico-content">
+                
+                <div class="card">
+                    <h2>O que é N8N?</h2>
+                    <p><strong>N8N (nodo a nodo)</strong> é uma plataforma de automação de código aberto que permite criar workflows complexos através de uma interface visual intuitiva ou programação direta.</p>
+                    
+                    <h3>Arquitetura de Fluxo:</h3>
+                    <ul>
+                        <li><strong>Nós (Nodes):</strong> Componentes que executam ações específicas</li>
+                        <li><strong>Gatilhos:</strong> Iniciam o fluxo com base em eventos</li>
+                        <li><strong>Conexões:</strong> Ligam os nós em sequência lógica</li>
+                        <li><strong>Dados:</strong> Fluem de um nó para outro em formato JSON</li>
+                    </ul>
+
+                    <h3>Características Principais:</h3>
+                    <ul>
+                        <li>Hospedagem própria ou em nuvem (cloud)</li>
+                        <li>Suporte a OAuth 2.0 para autenticação segura</li>
+                        <li>Integração com APIs RESTful</li>
+                        <li>Suporte a código (JavaScript/Python)</li>
+                        <li>Webhooks para integração bidirecional</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h2>Comparação: N8N vs Power Automate</h2>
+                    <table style="width: 100%; border-collapse: collapse; margin: 1rem 0;">
+                        <tr style="border-bottom: 2px solid var(--neon-cyan);">
+                            <th style="text-align: left; padding: 0.5rem; color: var(--neon-cyan);">Aspecto</th>
+                            <th style="text-align: left; padding: 0.5rem; color: var(--neon-cyan);">N8N</th>
+                            <th style="text-align: left; padding: 0.5rem; color: var(--neon-cyan);">Power Automate</th>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(0, 255, 255, 0.2);">
+                            <td style="padding: 0.5rem;">Código Aberto</td>
+                            <td style="padding: 0.5rem;">✅ Sim</td>
+                            <td style="padding: 0.5rem;">❌ Não</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(0, 255, 255, 0.2);">
+                            <td style="padding: 0.5rem;">Hospedagem Própria</td>
+                            <td style="padding: 0.5rem;">✅ Sim</td>
+                            <td style="padding: 0.5rem;">❌ Não</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(0, 255, 255, 0.2);">
+                            <td style="padding: 0.5rem;">Integração com Google</td>
+                            <td style="padding: 0.5rem;">✅ Completa</td>
+                            <td style="padding: 0.5rem;">⚠️ Limitada</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(0, 255, 255, 0.2);">
+                            <td style="padding: 0.5rem;">Dependência Microsoft</td>
+                            <td style="padding: 0.5rem;">❌ Nenhuma</td>
+                            <td style="padding: 0.5rem;">✅ Total</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(0, 255, 255, 0.2);">
+                            <td style="padding: 0.5rem;">Suporte a IA</td>
+                            <td style="padding: 0.5rem;">✅ Integração OpenAI/Grok</td>
+                            <td style="padding: 0.5rem;">⚠️ Limitado</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0.5rem;">Custo Premium</td>
+                            <td style="padding: 0.5rem;">💰 Mais barato</td>
+                            <td style="padding: 0.5rem;">💰💰 Mais caro</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="card">
+                    <h2>JSON: Formato de Troca de Dados</h2>
+                    <p><strong>JSON (JavaScript Object Notation)</strong> é o formato padrão usado no N8N para transmitir dados entre nós.</p>
+                    
+                    <h3>Estrutura Básica:</h3>
+                    <pre>{
+  "pessoa": "João",
+  "idade": 30,
+  "cidade": "São Paulo",
+  "hobbies": ["programação", "leitura"]
+}</pre>
+
+                    <h3>Conversão de Dados:</h3>
+                    <ul>
+                        <li><strong>JavaScript:</strong> JSON.stringify() e JSON.parse()</li>
+                        <li><strong>Python:</strong> json.dumps() e json.loads()</li>
+                        <li><strong>N8N:</strong> Node "Convert to File" para CSV, JSON, XML</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h2>Triggers Principais</h2>
+                    
+                    <h3>Webhook Trigger</h3>
+                    <p>Cria URL que dispara o workflow quando recebe dados externos. Útil para:</p>
+                    <ul>
+                        <li>Formulários web</li>
+                        <li>Integração com outros serviços</li>
+                        <li>Notificações em tempo real</li>
+                    </ul>
+
+                    <h3>On a Schedule (Cron)</h3>
+                    <p>Executa em horários programados:</p>
+                    <pre>Exemplos:
+- Todos os dias às 8:00
+- Segunda a sexta às 09:00
+- Primeira segunda de cada mês</pre>
+
+                    <h3>Event Trigger (Google Sheets)</h3>
+                    <p>Monitora planilhas e dispara quando:</p>
+                    <ul>
+                        <li>Nova linha é adicionada</li>
+                        <li>Célula específica é modificada</li>
+                        <li>Intervalo definido (a cada 5 minutos, 1 hora, etc)</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h2>Fluxo de Trabalho: Exemplo Prático</h2>
+                    <p>Automação para monitorar faltas de funcionários:</p>
+                    <ol>
+                        <li><strong>Trigger:</strong> Event Trigger no Google Sheets</li>
+                        <li><strong>Ação 1:</strong> Get Rows in Sheet (ler dados)</li>
+                        <li><strong>Ação 2:</strong> IF condition (verificar se falta)</li>
+                        <li><strong>Ação 3 (TRUE):</strong> Send Email Alert ao gerente</li>
+                        <li><strong>Ação 3 (FALSE):</strong> Append Row em sheet de "OK"</li>
+                    </ol>
+                </div>
+
+            </div>
+
+            <!-- Conteúdo Simplificado -->
+            <div class="content-version" id="eli12-content">
+                
+                <div class="card">
+                    <h2>O que é N8N? (Explicação Simples)</h2>
+                    <p>Imagine um <strong>robô assistente digital</strong> que faz tarefas repetitivas automaticamente. Você não precisa clicar em botões ou digitar dados manualmente. O robô faz isso por você!</p>
+                    
+                    <p><strong>Por exemplo:</strong></p>
+                    <ul>
+                        <li>Seu robô lê uma planilha toda manhã</li>
+                        <li>Vê se há faltas de funcionários</li>
+                        <li>Envia um e-mail automático alertando o gerente</li>
+                        <li>Tudo isso acontece sozinho, sem você fazer nada!</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h2>Como o N8N Funciona?</h2>
+                    <p>Pense em um <strong>quebra-cabeça</strong> onde cada peça é uma ação:</p>
+                    
+                    <h3>1. Gatilho (O início)</h3>
+                    <p>Algo "acorda" o robô, como:</p>
+                    <ul>
+                        <li>Um horário específico (8 da manhã)</li>
+                        <li>Um e-mail chegando</li>
+                        <li>Uma nova linha em uma planilha</li>
+                    </ul>
+
+                    <h3>2. Ações (O que fazer)</h3>
+                    <p>O robô executa tarefas em sequência:</p>
+                    <ul>
+                        <li>Ler dados de uma planilha</li>
+                        <li>Filtrar informações (apenas o que importa)</li>
+                        <li>Enviar um e-mail ou salvar em outro lugar</li>
+                    </ul>
+
+                    <h3>3. Resultado</h3>
+                    <p>O trabalho é feito automaticamente!</p>
+                </div>
+
+                <div class="card">
+                    <h2>Quando Usar N8N?</h2>
+                    <ul>
+                        <li>✅ Quando você faz a mesma coisa repetidas vezes</li>
+                        <li>✅ Quando precisa enviar muitos e-mails</li>
+                        <li>✅ Quando quer atualizar dados automaticamente</li>
+                        <li>✅ Quando precisa de alertas (notificações)</li>
+                    </ul>
+
+                    <p><strong>Exemplos do mundo real:</strong></p>
+                    <ul>
+                        <li>Monitorar quando um produto sai do estoque</li>
+                        <li>Alertar gerentes sobre problemas de forma automática</li>
+                        <li>Copiar dados de um aplicativo para outro</li>
+                        <li>Enviar relatórios de vendas toda semana</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h2>Diferença: N8N vs Power Automate</h2>
+                    <p><strong>Power Automate:</strong> É da Microsoft, funciona bem com ferramentas da Microsoft, mas é mais caro e tem limitações.</p>
+                    <p><strong>N8N:</strong> Mais flexível, funciona com qualquer ferramenta, mais barato, e você tem mais controle.</p>
+                    <p>Resumindo: <strong>N8N = mais liberdade, Power Automate = mais fácil se você usa Microsoft</strong></p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SEÇÃO: SOBRE/CONTATO -->
+        <section id="sobre">
+            <div class="hero">
+                <h1>Sobre Este Site</h1>
+                <p>Anotações de estudo sobre N8N - Automação de Processos</p>
+            </div>
+
+            <div class="card">
+                <h2>📖 Propósito</h2>
+                <p>Este site é um compilado de anotações estruturadas sobre a plataforma N8N, organizado em formato de revisão com explicações técnicas e simplificadas (ELI12).</p>
+            </div>
+
+            <div class="card">
+                <h2>🎯 Objetivo de Aprendizado</h2>
+                <ul>
+                    <li>Dominar a criação de workflows automatizados</li>
+                    <li>Integrar múltiplas plataformas (Google Sheets, Gmail, APIs)</li>
+                    <li>Implementar automações em cenários reais de negócio</li>
+                    <li>Monitorar e otimizar processos automatizados</li>
+                    <li>Usar JavaScript e Python para lógica customizada</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>⚡ Recursos Principais do Site</h2>
+                <ul>
+                    <li><strong>Navbar Neon:</strong> Navegação rápida entre seções</li>
+                    <li><strong>Toggle Técnico/ELI12:</strong> Alterna entre explicações avançadas e simples</li>
+                    <li><strong>Design Cyberpunk:</strong> Interface visual moderna e futurista</li>
+                    <li><strong>Responsivo:</strong> Funciona em desktop, tablet e mobile</li>
+                    <li><strong>Efeitos Neon:</strong> Animações e brilho para melhor experiência visual</li>
+                </ul>
+            </div>
+
+            <div class="card highlight">
+                <h3>💡 Como Usar Este Site</h3>
+                <ol>
+                    <li>Use a <strong>navbar superior</strong> para navegar entre seções</li>
+                    <li>Em "Resumos Técnicos", alterne entre <strong>Versão Técnica</strong> e <strong>Simplificada</strong></li>
+                    <li>Leia os conteúdos estruturados em módulos para aprendizado progressivo</li>
+                    <li>Use como referência rápida durante seus estudos</li>
+                    <li>Revise regularmente para reforçar o aprendizado</li>
+                </ol>
+            </div>
+
+            <div class="card">
+                <h2>🔧 Stack Tecnológico do Site</h2>
+                <ul>
+                    <li><strong>HTML5:</strong> Estrutura semântica</li>
+                    <li><strong>CSS3:</strong> Design moderno com efeitos neon e animações</li>
+                    <li><strong>JavaScript Puro:</strong> Funcionalidades interativas sem dependências</li>
+                    <li><strong>Google Fonts:</strong> Tipografia futurista (Orbitron, VT323, Share Tech Mono)</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>⚡ N8N Study Hub - Anotações para Revisão de Automação</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">2025 | Site responsivo e otimizado por Lucas Farias.</p>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
